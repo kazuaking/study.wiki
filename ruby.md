@@ -30,7 +30,8 @@ hoges = [1, 2, 4, 6]    #=>[1, 2, 4, 6]
 # 追加
 hoges << 8   #=>[1, 2, 4, 6, 8]
 fugas << 3   # 変数が無いと怒られます。
-NameError: undefined local variable or method `hugas' for main:Object
+#=> NameError: undefined local variable or method `hugas' for main:Object
+
 # 取得
 hoges[0]   #=> 2
 # 削除
