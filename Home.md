@@ -1,3 +1,4 @@
 Welcome to the study wiki!
 
-[[ruby]]
+[[ruby object]]
+[[ruby control structures]]
