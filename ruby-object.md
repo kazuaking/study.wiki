@@ -24,6 +24,9 @@ false.class   #=> FalseClass
 nil   #=> nil
 nil.class   #=> NilClass
 ```
+true/false/nil( null )もオブジェクトです。
+.classはObjectクラスに定義されています。
+http://docs.ruby-lang.org/ja/2.2.0/class/Object.html
 
 
 ```ruby
