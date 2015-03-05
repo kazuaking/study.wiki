@@ -42,3 +42,20 @@ hoges   #=>[2, 4, 6]
 # 操作のメソッドはだいたいそろってる
 
 ```
+
+```ruby
+# 宣言
+hoges = {}   #=> {}
+hoges = {hoge: 1, fuga: 2}   #=> {:hoge=>1, :fuga=>2}
+# 追加
+hoges[:piyp]  = 5  #=> {:hoge=>1, :fuga=>2, :piyp=>5}
+fugas[:piyo]   # 変数が無いと怒られます。
+#=> NameError: undefined local variable or method `fugas' for main:Object
+
+# 取得
+hoges[:hoge]   #=> 1
+# 削除
+hoges.delete(:fuga) #=> 8
+hoges   #=> {:hoge=>1, :piyp=>5}
+# 操作のメソッドはだいたいそろってる
+```
