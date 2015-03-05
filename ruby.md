@@ -13,3 +13,10 @@
 :hoge.class   #=> Symbol
 ```
 
+```ruby
+# そのほか
+true.class   #=> TrueClass
+false.class   #=> FalseClass
+>nil   #=> nil
+nil.class   #=> NilClass
+```
