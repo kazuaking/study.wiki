@@ -17,7 +17,7 @@
 # そのほか
 true.class   #=> TrueClass
 false.class   #=> FalseClass
->nil   #=> nil
+nil   #=> nil
 nil.class   #=> NilClass
 ```
 
