@@ -20,3 +20,25 @@ false.class   #=> FalseClass
 >nil   #=> nil
 nil.class   #=> NilClass
 ```
+
+
+```
+配列操作
+配列操作
+# 宣言
+hoges = []   #=> []
+hoges = [1, 2, 4, 6]    #=>[1, 2, 4, 6]
+# 追加
+hoges << 8   #=>[1, 2, 4, 6, 8]
+fugas << 3   # 変数が無いと怒られます。
+NameError: undefined local variable or method `hugas' for main:Object
+# 取得
+hoges[0]   #=> 2
+# 削除
+hoges.delete(8)  #=> 8
+hoges   #=>[1, 2, 4, 6]
+hoges.delete_at(0)  #=> 1
+hoges   #=>[2, 4, 6]
+# 操作のメソッドはだいたいそろってる
+
+```
