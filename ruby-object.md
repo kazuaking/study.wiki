@@ -51,6 +51,7 @@ hoges   #=>[2, 4, 6]
 ```
 
 ```ruby
+# ハッシュ
 # 宣言
 hoges = {}   #=> {}
 hoges = {hoge: 1, fuga: 2}   #=> {:hoge=>1, :fuga=>2}
