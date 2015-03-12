@@ -5,8 +5,8 @@ if 'hoge'.length > 3
 else
  puts 'piyo'
 end
-# => nil
 # 表示 'fuga'
+# => nil
 ```
 
 ```ruby
@@ -22,4 +22,7 @@ puts foo
 
 
 ```ruby
+puts 'hoge'.length > 3 ? 'fuga' : 'puyo'
+# 表示 'fuga'
+# => nil
 ```
