@@ -1,4 +1,21 @@
-# java
+# ruby
+
+```bash
+$ vi hello_world.rb
+```
+
+
+```ruby
+puts 'hello world'
+```
+
+
+```bash
+$ ruby hello_world.rb
+hello world
+```
+
+# ex) java
 
 ```bash
 $ vi hello_world.java
@@ -17,19 +34,4 @@ $ javac hello_world.java
 $ java hello_world.class
 ```
 
-
-
-```bash
-$ vi hello_world.rb
-```
-
-
-```ruby
-puts 'hello world'
-```
-
-
-```bash
-$ ruby hello_world.rb
-hello world
-```
+### ex) php
