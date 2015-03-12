@@ -1,4 +1,4 @@
-# ruby
+## ruby
 
 ```bash
 $ vi hello.rb
@@ -15,12 +15,13 @@ $ ruby hello.rb
 hello world
 ```
 
-##### or
+#### or
 
 ```bash
 ruby -e "puts 'hello world'"
 ```
-# ex. java
+
+## java
 
 ```bash
 $ vi hello.java
@@ -39,7 +40,7 @@ $ javac hello.java
 $ java hello.class
 ```
 
-# ex. php
+## php
 ```bash
 $ vi hello.php
 ```
@@ -59,7 +60,7 @@ $ vi hello.php
 $ open http://localhost/hello.php
 ```
 
-##### or
+#### or
 
 
 ``` bash
