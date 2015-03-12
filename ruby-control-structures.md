@@ -1,5 +1,6 @@
-```ruby
 # if
+
+```ruby
 if 'hoge'.length > 3
  puts 'fuga'
 else
