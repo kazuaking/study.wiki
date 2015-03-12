@@ -53,3 +53,10 @@ $ vi hello.php
 ```bash
 $ open http://localhost/hello.php
 ```
+
+##### or
+
+
+``` bash
+$ php -r "echo '123';"
+```
