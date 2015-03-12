@@ -29,6 +29,33 @@ true/false/nil( null )もオブジェクトです。
 http://docs.ruby-lang.org/ja/2.2.0/class/Object.html
 
 
+# 変数
+
+### 参照渡しです。
+
+```ruby
+a = 'hoge'
+b = nil
+
+a.__id__ #=> 351208
+b.__id__ #=> 8
+b = a
+
+b.__id__ #=> 351208
+```
+
+### メソッドがレシーバを返すものには注意が必要です。
+```ruby
+a = 'bar'
+b = a
+
+a.insert(0, 'foo')  # レシーバが返される
+a #=> "foobar"
+b #=> "foobar"
+```
+
+
+
 # Array
 ```ruby
 # 宣言
@@ -71,17 +98,3 @@ hoges   #=> {:hoge=>1, :piyp=>5}
 シンボル以外は  {‘hoge’ => 1} という書き方になります。
 ※通称ハッシュロケット
 
-
-
-# 変数は参照渡しになります。
-
-```ruby
-a = 'hoge'
-b = nil
-
-a.__id__ #=> 351208
-b.__id__ #=> 8
-b = a
-
-b.__id__ #=> 351208
-```
