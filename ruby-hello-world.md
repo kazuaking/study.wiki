@@ -1,3 +1,24 @@
+# java
+
+```bash
+$ vi hello_world.java
+```
+
+```java
+class sample{
+  public static void main(String args[]){
+    System.out.println("hello world");
+  }
+}
+```
+
+```bash
+$ javac hello_world.java
+$ java hello_world.class
+```
+
+
+
 ```bash
 $ vi hello_world.rb
 ```
