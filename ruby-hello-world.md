@@ -1,7 +1,7 @@
 # ruby
 
 ```bash
-$ vi hello_world.rb
+$ vi hello.rb
 ```
 
 
@@ -11,14 +11,14 @@ puts 'hello world'
 
 
 ```bash
-$ ruby hello_world.rb
+$ ruby hello.rb
 hello world
 ```
 
-# ex) java
+# ex. java
 
 ```bash
-$ vi hello_world.java
+$ vi hello.java
 ```
 
 ```java
@@ -30,8 +30,26 @@ class sample{
 ```
 
 ```bash
-$ javac hello_world.java
-$ java hello_world.class
+$ javac hello.java
+$ java hello.class
 ```
 
-### ex) php
+# ex. php
+```bash
+$ vi hello.php
+```
+
+```php
+<html>
+ <head>
+  <title>PHP Test</title>
+ </head>
+ <body>
+ <?php echo 'Hello World'; ?> 
+ </body>
+</html>
+```
+
+```bash
+$ open http://localhost/hello.php
+```
