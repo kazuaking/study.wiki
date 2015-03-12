@@ -1,5 +1,6 @@
 Welcome to the study wiki!
 
+### [[ruby hello world]]
 ### [[ruby object]]
 ### [[ruby control structures]]
 ### [[ruby class/module]]
