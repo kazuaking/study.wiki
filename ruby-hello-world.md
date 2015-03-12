@@ -15,6 +15,11 @@ $ ruby hello.rb
 hello world
 ```
 
+##### or
+
+```bash
+ruby -e "puts 'hello world'"
+```
 # ex. java
 
 ```bash
@@ -58,5 +63,5 @@ $ open http://localhost/hello.php
 
 
 ``` bash
-$ php -r "echo '123';"
+$ php -r "echo 'hello world';"
 ```
