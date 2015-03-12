@@ -1,5 +1,6 @@
-```ruby
 # 数値
+
+```ruby
 123   #=> 123
 123.class   #=> Fixnum
 123.12.class   #=> Float
@@ -7,18 +8,17 @@
 ```
 精度によって型がかわります。
 
-```ruby
 # 文字列
+```ruby
 "123"   #=> "123"
 "123".class   #=> String
 :hoge   #=> :hoge
 :hoge.class   #=> Symbol
 ```
-Stringは定義するたびにメモリを使いますが、
-Symbolは一度定義するとメモリが固定され、使い回されます。同じオブジェクトが使われることになるのでhashのキーによく使います。
+* Stringは定義するたびにメモリを使いますが、Symbolは一度定義するとメモリが固定され、使い回されます。同じオブジェクトが使われることになるのでhashのキーによく使います。
 
-```ruby
 # そのほか
+```ruby
 true.class   #=> TrueClass
 false.class   #=> FalseClass
 nil   #=> nil
@@ -29,8 +29,8 @@ true/false/nil( null )もオブジェクトです。
 http://docs.ruby-lang.org/ja/2.2.0/class/Object.html
 
 
+# Array
 ```ruby
-# 配列操作
 # 宣言
 hoges = []   #=> []
 hoges = [1, 2, 4, 6]    #=>[1, 2, 4, 6]
@@ -50,14 +50,14 @@ hoges   #=>[2, 4, 6]
 
 ```
 
+# hash
 ```ruby
-# ハッシュ
 # 宣言
 hoges = {}   #=> {}
 hoges = {hoge: 1, fuga: 2}   #=> {:hoge=>1, :fuga=>2}
 # 追加
-hoges[:piyp]  = 5  #=> {:hoge=>1, :fuga=>2, :piyp=>5}
-fugas[:piyo]   # 変数が無いと怒られます。
+hoges[:piyp] = 5 #=> {:hoge=>1, :fuga=>2, :piyp=>5}
+fugas[:piyo] = 5 # 変数が無いと怒られます。
 #=> NameError: undefined local variable or method `fugas' for main:Object
 
 # 取得
@@ -67,6 +67,6 @@ hoges.delete(:fuga) #=> 8
 hoges   #=> {:hoge=>1, :piyp=>5}
 # 操作のメソッドはだいたいそろってる
 ```
-ruby 1.9 から、hashはシンボルを使用する場合,  '{hoge: 1}'で書けます。
+* ruby 1.9 から、hashはシンボルを使用する場合,  '{hoge: 1}'で書けます。
 シンボル以外は  {‘hoge’ => 1} という書き方になります。
 ※通称ハッシュロケット
