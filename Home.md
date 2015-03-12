@@ -2,6 +2,7 @@ Welcome to the study wiki!
 
 ### [[ruby object]]
 ### [[ruby control structures]]
+### [[ruby class/module]]
 
 
 #### [Rubyコーディング規約](http://www.ruby.or.jp/ja/tech/development/ruby/050_coding_rule.html)
