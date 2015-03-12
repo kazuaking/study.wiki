@@ -23,3 +23,25 @@ $hoge = new Hoge();
 ```
 
 
+## make class
+
+### ruby
+
+```ruby
+class Hoge
+end
+```
+
+### java
+
+```java
+class Hoge {
+}
+```
+
+```php
+<?php
+class Hoge {
+}
+?>
+```
