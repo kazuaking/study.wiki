@@ -5,13 +5,13 @@
 ### ruby
 
 ```ruby
-tv = Hoge.new
+hoge = Hoge.new
 ```
 
 ### java
 
 ```java
-Hoge tv = new Hoge();
+Hoge hoge = new Hoge();
 ```
 
 ### php
