@@ -27,3 +27,10 @@ puts 'hoge'.length > 3 ? 'fuga' : 'puyo'
 # 表示 'fuga'
 # => nil
 ```
+
+
+# loop
+
+## for 
+## while
+## each
