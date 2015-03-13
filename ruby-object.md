@@ -17,16 +17,16 @@
 ```
 * Stringは定義するたびにメモリを使いますが、Symbolは一度定義するとメモリが固定され、使い回されます。同じオブジェクトが使われることになるのでhashのキーによく使います。
 
-# そのほか
+# 疑似変数
 ```ruby
 true.class   #=> TrueClass
 false.class   #=> FalseClass
 nil   #=> nil
 nil.class   #=> NilClass
 ```
-true/false/nil( null )もオブジェクトです。
-.classはObjectクラスに定義されています。
-http://docs.ruby-lang.org/ja/2.2.0/class/Object.html
+* true/false/nil( null )は疑似変数と呼ばれ特定のオブジェクトが代入されておりユーザーは変更出来ません。
+
+※.classはObjectクラスに定義されています。 http://docs.ruby-lang.org/ja/2.2.0/class/Object.html
 
 
 # 変数
