@@ -35,18 +35,57 @@ puts 'hoge'.length > 3 ? 'fuga' : 'puyo'
 
 ```rb
 # for
-list = [1, 2, 5, 13, 21]
+list = [1, 2, 3, 5, 8]
 for item in list
   puts item
 end
 1
 2
+3
 5
-13
-21
-=> [1, 2, 5, 13, 21]  # listが返る
+8
+#=> [1, 2, 3, 5, 8]  # listが返る
 ```
 
 
 ## while
-## each
+## each/map
+
+```rb
+list.each do |item|
+  puts item
+end
+1
+2
+3
+5
+8
+#=> [1, 2, 3, 5, 8]
+```
+
+```rb
+list.each { |item| puts item }
+1
+2
+3
+5
+8
+#=> [1, 2, 3, 5, 8]
+```
+
+```rb
+list.map do |item|
+  item.to_s
+end
+#=> ["1", "2", "3", "5", "8"]
+```
+
+```rb
+list.map { |item| item.to_s }
+#=> ["1", "2", "3", "5", "8"]
+```
+
+```rb
+list.map(&:to_s)
+#=> ["1", "2", "3", "5", "8"]
+```
