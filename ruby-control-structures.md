@@ -32,5 +32,21 @@ puts 'hoge'.length > 3 ? 'fuga' : 'puyo'
 # loop
 
 ## for 
+
+```rb
+# for
+list = [1, 2, 5, 13, 21]
+for item in list
+  puts item
+end
+1
+2
+5
+13
+21
+=> [1, 2, 5, 13, 21]  # listが返る
+```
+
+
 ## while
 ## each
