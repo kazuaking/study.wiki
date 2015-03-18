@@ -94,3 +94,19 @@ class Person{
 ***
 
 # module
+
+
+```ruby
+module Greet
+  def hi
+    "hi!"
+  end
+end
+
+Class Person
+  include Greet #Greetモジュールをincludeする
+end
+
+person = Person.new
+puts person.hi  # => "hi!"
+```
