@@ -137,7 +137,7 @@ class Person
   # イニシャライザ
   def initialize(name: 'unknown', country: nil) # Ruby2.0の機能キーワード引数
     @name = name
-    @country = country || default_country  # || でcountryがnilならdefault_countryを使用
+    @country = country || default_country  # countryに明示的にnilが指定されたらdefault_countryを使用
   end
 
   # 破壊的メソッドに!を付けるのは慣習(緩やかなルール)
@@ -146,10 +146,15 @@ class Person
     @country = default_country
   end
 
+  def check!
+    raise "Person unknown" if @name == 'unknown'
+  end
+
   # クラスメソッド
   def self.human?  # true/falseを返すメソッドに?を付けるのも慣習
     true
   end
+
   # まとめるのも出来る
   class << self
     def beast?  # true/falseを返すメソッドに?を付けるのも慣習
@@ -176,5 +181,5 @@ p.default_country
 # でも
 p.send(:default_country) #=> "japanese"
 # sendで呼べちゃう
-
+p.try(:default_country) #=> "japanese"
 ```
