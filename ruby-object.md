@@ -52,7 +52,7 @@ false.class   #=> FalseClass
 nil   #=> nil
 nil.class   #=> NilClass
 ```
-* true/false/nil( null )は疑似変数と呼ばれ特定のオブジェクトが代入されておりユーザーは変更出来ません。
+* true/false/nil( null )は疑似変数と呼ばれ特定のオブジェクトへのポインタをさしていて、ユーザーは変更出来ません。
 
 ※.classはObjectクラスに定義されています。 http://docs.ruby-lang.org/ja/2.2.0/class/Object.html
 
