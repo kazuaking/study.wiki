@@ -38,6 +38,7 @@ class Person
   end
 end
 ```
+* メソッドもifとかと同じで、ブロック内の最後の行が返り値になります。
 
 ```ruby
   #　NOTE: 以下の書き方で自動に作成してくれる 
@@ -45,7 +46,7 @@ end
   attr_reader :name       # プロパティnameの（getterのみread only的な使い方）
   attr_writer :name       # プロパティnameの（setterのみwrite only的な使い方）
 ```
-
+* こんな便利な機能が標準で搭載されています
 
 ```ruby
 class Person
@@ -53,7 +54,7 @@ class Person
 end
 ```
 
-これだけ！
+* なんとこれだけ！
 
 ### java
 
@@ -69,7 +70,7 @@ public class Person {
     }
 }
 ```
-
+* oh...
 
 ### php
 
@@ -95,6 +96,8 @@ class Person{
 
 # module
 
+* 面倒なので比較はしません。
+
 ### クラスへinclude
 
 ```ruby
@@ -112,7 +115,8 @@ person = Person.new
 person.hi  # => "hi!"
 ```
 
-## モジュールファンクション
+
+### モジュールファンクション
 
 ```ruby
 module Greet
@@ -121,6 +125,75 @@ module Greet
   end
   module_function :hi
 end
+
 Greet::hi  # => "hi!"
 Greet.hi  # => "hi!" # これでも呼べるが::の方が推奨されている
+```
+
+### ネームスペース
+
+```ruby
+module Greet
+  class Say  
+    def self.hi
+      "hi!!"
+    end
+  end
+end
+
+Greet::Say.hi #=> "hi!!"
+```
+
+
+### 色々
+
+
+```ruby
+class Person
+  attr_accessor :name
+  attr_accessor :country
+
+  # イニシャライザ
+  def initialize(name: 'unknown', country: nil) # Ruby2.0の機能キーワード引数
+    @name = name
+    @country = country || default_country
+  end
+
+  # 破壊的メソッドに!を付けるのは慣習(緩やかなルール)
+  def unknown!
+    @name = 'unknown'
+    @country = default_country
+  end
+
+  # クラスメソッド
+  def self.human?  # true/falseを返すメソッドに?を付けるのも慣習
+    true
+  end
+  # まとめるのも出来る
+  class << self
+    def beast?  # true/falseを返すメソッドに?を付けるのも慣習
+      false
+    end
+  end
+
+  private
+
+  # privateと宣言した後のメソッドはすべてprivateになる
+  def default_country
+    'japanese'
+  end
+end
+
+Person.human? #=> true
+Person.beast? #=> false
+p = Person.new(name: 'kazuaking', country: 'usa')
+p.name #=> 'kazuaking'
+
+
+p.default_country
+#=> NoMethodError: private method `default_country' ...
+# でも
+p.send(:default_country) #=> "japanese"
+# sendで呼べちゃう
+
 ```
