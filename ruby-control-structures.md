@@ -1,7 +1,5 @@
 # if
 
-* ifの書き方はこんな感じ
-
 ```ruby
 if 'hoge'.length > 3
  puts 'fuga'
@@ -11,6 +9,8 @@ end
 # 表示 'fuga'
 # => nil
 ```
+* ifの書き方はこんな感じ
+
 
 ```ruby
 foo = if 'hoge'.length > 3
@@ -51,6 +51,19 @@ end
 
 ## while
 
+```ruby
+cnt = 0
+while cnt < 3
+  puts 'foobar'
+  cnt += 1
+end
+# 表示:
+#   foobar
+#   foobar
+#   foobar
+#=> nil
+```
+* whileもある（使った記憶無し）
 
 ## each/map
 
@@ -103,3 +116,9 @@ list.map(&:to_s)
 
 * ブロックのレシーバが単一のメソッドを呼び出す場合、上記のように書きます。（わかってる人風のコードなのでナウいです）
 
+
+```rb
+5.times.map { :a } #=> [:a, :a, :a, :a, :a] # Enumeratorクラス
+(5...10).map { |a| a } #=> [5, 6, 7, 8, 9]  # Rangeクラス
+```
+* eachでも可
