@@ -147,7 +147,22 @@ class Person
   end
 
   def check!
-    raise "Person unknown" if @name == 'unknown'
+    raise "Person unknown" if @name == 'unknown'  # 例外 文字列だけでRuntimeErrorになる。
+  end
+
+  # 例外補足
+  def etc
+    begin
+      # 通常処理
+    rescue
+      # 例外処理。引数を省略すると、StandardErrorのサブクラスの例外のみ処理する
+    rescue SomeError
+      # 例外処理。SomeErrorの例外のみ処理する。
+    ensure
+      # 例外の発生に関わらず必ず実行される処理
+    else
+      # 例外が発生しなかったときに実行される処理
+    end
   end
 
   # クラスメソッド
@@ -175,6 +190,8 @@ Person.beast? #=> false
 p = Person.new(name: 'kazuaking', country: 'usa')
 p.name #=> 'kazuaking'
 
+p.check!
+#=> RuntimeError: Person unknown
 
 p.default_country
 #=> NoMethodError: private method `default_country' ...
