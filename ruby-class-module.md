@@ -95,6 +95,7 @@ class Person{
 
 # module
 
+### クラスへinclude
 
 ```ruby
 module Greet
@@ -103,10 +104,23 @@ module Greet
   end
 end
 
-Class Person
+class Person
   include Greet #Greetモジュールをincludeする
 end
 
 person = Person.new
-puts person.hi  # => "hi!"
+person.hi  # => "hi!"
+```
+
+## モジュールファンクション
+
+```ruby
+module Greet
+  def hi
+    "hi!"
+  end
+  module_function :hi
+end
+Greet::hi  # => "hi!"
+Greet.hi  # => "hi!" # これでも呼べるが::の方が推奨されている
 ```
