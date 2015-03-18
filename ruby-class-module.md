@@ -1,31 +1,6 @@
 # class
 
-## new instance
-
-### ruby
-
-```ruby
-hoge = Hoge.new
-```
-
-### java
-
-```java
-Hoge hoge = new Hoge();
-```
-
-### php
-
-
-
-```php
-$hoge = new Hoge();
-```
-
-
-## make class
-
-### ruby
+## ruby
 
 ```ruby
 class Person
@@ -37,6 +12,8 @@ class Person
     @name = name
   end
 end
+
+person = Person.new
 ```
 * メソッドもifとかと同じで、ブロック内の最後の行が返り値になります。
 
@@ -56,7 +33,7 @@ end
 
 * なんとこれだけ！
 
-### java
+## java
 
 ```java
 public class Person {
@@ -69,10 +46,11 @@ public class Person {
         this.name = name;
     }
 }
+Person person = new Person
 ```
 * oh...
 
-### php
+## php
 
 ```php
 <?php
@@ -88,6 +66,8 @@ class Person{
     }
 }
 ?>
+
+$person = new Person();
 ```
 
 
@@ -97,8 +77,9 @@ class Person{
 # module
 
 * 面倒なので比較はしません。
+* moduleはいくつか使い方があります。
 
-### クラスへinclude
+## クラスへinclude
 
 ```ruby
 module Greet
@@ -116,7 +97,7 @@ person.hi  # => "hi!"
 ```
 
 
-### モジュールファンクション
+## モジュールファンクション
 
 ```ruby
 module Greet
@@ -130,7 +111,7 @@ Greet::hi  # => "hi!"
 Greet.hi  # => "hi!" # これでも呼べるが::の方が推奨されている
 ```
 
-### ネームスペース
+## ネームスペース
 
 ```ruby
 module Greet
@@ -145,7 +126,7 @@ Greet::Say.hi #=> "hi!!"
 ```
 
 
-### 色々
+## その他色々
 
 
 ```ruby
@@ -156,7 +137,7 @@ class Person
   # イニシャライザ
   def initialize(name: 'unknown', country: nil) # Ruby2.0の機能キーワード引数
     @name = name
-    @country = country || default_country
+    @country = country || default_country  # || でcountryがnilならdefault_countryを使用
   end
 
   # 破壊的メソッドに!を付けるのは慣習(緩やかなルール)
