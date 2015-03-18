@@ -28,14 +28,29 @@ $hoge = new Hoge();
 ### ruby
 
 ```ruby
-class Hoge
+class Person
+  def name
+    @name
+  end
+
+  def name=(name)
+    @name = name
+  end
 end
 ```
 
 ### java
 
 ```java
-class Hoge {
+public class Person {
+    private int name;
+
+    public int getName() {
+        return name;
+    }
+    public void setName(int name) {
+        this.name = name;
+    }
 }
 ```
 
@@ -44,7 +59,16 @@ class Hoge {
 
 ```php
 <?php
-class Hoge {
+class Person{
+    private $name;
+
+    public function get_name($name){
+        return $this->name;
+    }
+
+    public function set_name($name){
+        $this->name = $name;
+    }
 }
 ?>
 ```
