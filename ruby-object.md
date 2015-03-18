@@ -42,7 +42,7 @@ Symbol.all_symbols.size #=> 40328
 Symbol.all_symbols.size #=> 40329
 ```
 * Symbolは永久に消えません。Ruby2.2.0からGCの対象になったようですがそれ以前のRubyの場合GCの対象ではありません。むやみなto_symは危険です。
-参考：　http://fiveteesixone.lackland.io/2015/01/21/symbol-gc-ruby-2-2/
+ * 参考：　http://fiveteesixone.lackland.io/2015/01/21/symbol-gc-ruby-2-2/
 
 
 # 疑似変数
