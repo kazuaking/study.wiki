@@ -14,8 +14,20 @@
 "123".class   #=> String
 :hoge   #=> :hoge
 :hoge.class   #=> Symbol
+"fuga".to_sym  #=> :fuga
 ```
 * Stringは定義するたびにメモリを使いますが、Symbolは一度定義するとメモリが固定され、使い回されます。同じオブジェクトが使われることになるのでhashのキーによく使います。
+
+### シンボルに関しての注意
+
+```ruby
+Symbol.all_symbols.size #=> 40328
+:hoge #=> :hoge
+Symbol.all_symbols.size #=> 40329
+```
+* Symbolは永久に消えません。Ruby2.2.0からGCの対象になったようですがそれ以前のRubyの場合GCの対象ではありません。むやみなto_symは危険です。
+参考：　http://fiveteesixone.lackland.io/2015/01/21/symbol-gc-ruby-2-2/
+
 
 # 疑似変数
 ```ruby
