@@ -36,6 +36,10 @@ puts 'hoge'.length > 3 ? 'fuga' : 'puyo'
 ```
 * `if/else`のような単純な条件で単一の戻り値の場合、三項演算子が推奨されています。
 
+# 比較演算子
+
+http://docs.ruby-lang.org/ja/1.9.3/doc/symref.html
+
 # loop
 
 ## for 
