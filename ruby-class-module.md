@@ -41,9 +41,9 @@ end
 
 ```ruby
   #　NOTE: 以下の書き方で自動に作成してくれる 
-  attr_accessor :name       # プロパティnameの（getter/setter）
-  attr_reader :name           # プロパティnameの（getterのみread only的な使い方）
-  attr_writer :name           # プロパティnameの（setterのみwrite only的な使い方）
+  attr_accessor :name     # プロパティnameの（getter/setter）
+  attr_reader :name       # プロパティnameの（getterのみread only的な使い方）
+  attr_writer :name       # プロパティnameの（setterのみwrite only的な使い方）
 ```
 
 
