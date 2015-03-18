@@ -3,8 +3,10 @@
 ```ruby
 if 'hoge'.length > 3
  puts 'fuga'
-else
+elsif 'hoge'.length > 2
  puts 'piyo'
+else
+ puts 'buu'
 end
 # 表示 'fuga'
 # => nil
@@ -15,13 +17,16 @@ end
 ```ruby
 foo = if 'hoge'.length > 3
         'fuga'
-      else
+      elsif 'hoge'.length > 2
         'piyo'
+      else
+        'boo'
       end
 # => 'fuga'
 puts foo
 # 表示 'fuga'
 ```
+
 * ifはブロック内の最後の行の返り値を返します。(一時変数が減らせるのでよくつかいます）
 
 ```ruby
@@ -48,6 +53,8 @@ end
 8
 #=> [1, 2, 3, 5, 8]  # listが返る
 ```
+
+* forはこんな感じ（使った記憶無し）
 
 ## while
 
