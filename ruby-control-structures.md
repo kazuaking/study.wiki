@@ -2,11 +2,11 @@
 
 ```ruby
 if 'hoge'.length > 3
- puts 'fuga'
+  puts 'fuga'
 elsif 'hoge'.length > 2
- puts 'piyo'
+  puts 'piyo'
 else
- puts 'buu'
+  puts 'buu'
 end
 # 表示 'fuga'
 # => nil
