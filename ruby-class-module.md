@@ -57,7 +57,7 @@ Person person = new Person
 class Person{
     private $name;
 
-    public function get_name($name){
+    public function get_name{
         return $this->name;
     }
 
